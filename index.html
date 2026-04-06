@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anupam Sobti | Professor of GeoAI & Computer Science</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo">Anupam Sobti</a>
+            <div class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#research">Research</a>
+                <a href="#publications">Publications</a>
+                <a href="#teaching">Teaching</a>
+                <a href="#contact">Contact</a>
+                <button id="theme-toggle" class="theme-btn" title="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <!-- Mobile Menu Toggle (Simplified) -->
+            <div class="mobile-toggle" style="display: none;">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <img src="assets/hero-bg.png" class="hero-bg-img" alt="Background pattern">
+        <div class="hero-content reveal">
+            <div class="descriptor">Assistant Professor, Plaksha University</div>
+            <div style="font-size: 0.9rem; color: var(--text-muted); margin-top: -1rem; margin-bottom: 1.5rem;">Previously: MSR, IITD, QCOM</div>
+            <h1>Anupam Sobti</h1>
+            <p class="tagline">Applied research driving sustainable communities through Geospatial Computer Vision and Machine Learning.</p>
+            <div class="hero-btns">
+                <a href="#publications" class="btn btn-primary">Selected Publications</a>
+                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            </div>
+        </div>
+        <div class="hero-image reveal">
+            <div class="profile-wrapper">
+                <img src="assets/profile.png" alt="Anupam Sobti">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-grid">
+            <div class="about-text reveal">
+                <h2>Bridging AI and Our Physical World</h2>
+                <p>I am interested in applied research that drives sustainable communities by reducing the information gap among various stakeholders, e.g., information about heat islands in the city, or information about crop health to an insurance company. I use techniques from computer vision, machine learning and embedded systems to design these systems. Recent focus in the group has been using techniques in self supervised learning to build scalable and generalizable models that can be applied to areas in urban planning and agriculture.</p>
+                <p>I lead the <strong>Geospatial Computer Vision Group</strong> at Plaksha University, Mohali, India. Our vision is to develop state of the art geospatial intelligence for supporting domains across urban climate, agriculture, and water security. Have a look at our latest publications to know more.</p>
+                <p>I am on the lookout for industries, startups, and students for collaboration towards these goals. If you think I can help, please <a href="#contact" style="color: var(--accent); font-weight: 600;">get in touch</a>.</p>
+                <div class="expertise-list">
+                    <span class="tag">Machine Learning</span>
+                    <span class="tag">Remote Sensing</span>
+                    <span class="tag">Urban Informatics</span>
+                    <span class="tag">Sustainability</span>
+                    <span class="tag">Graph Neural Networks</span>
+                </div>
+            </div>
+            <div class="about-stats reveal">
+                <div class="research-grid">
+                    <div class="research-card" style="padding: 30px;">
+                        <h3>Vision</h3>
+                        <p>To create a digital twin of the Earth that enables proactive decision-making for global sustainability.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Areas -->
+    <section id="research" class="research">
+        <div class="section-header reveal">
+            <div>
+                <div class="subtitle">Our Vision</div>
+                <h2>Geospatial AI for cities and farms</h2>
+            </div>
+        </div>
+
+        <div class="research-mission reveal">
+            <p>Our group develops state-of-the-art geospatial intelligence to bridge the information gap in sustainable urban planning and agriculture. We leverage Computer Vision and ML to transform satellite imagery into actionable insights for climate resilience and resource management.</p>
+        </div>
+
+        <div class="focus-grid reveal">
+            <div class="focus-card">
+                <i class="fas fa-city"></i>
+                <h3>Urban Planning</h3>
+                <p>Building perception stacks to monitor urban resources—land use, roofs, trees, and lakes—to inform high-resolution climate and mobility models.</p>
+            </div>
+            <div class="focus-card">
+                <i class="fas fa-seedling"></i>
+                <h3>Agriculture</h3>
+                <p>Developing self-supervised learning for agro-climatic understanding, building dedicated models for crop stress analysis and yield prediction.</p>
+            </div>
+        </div>
+
+        <div class="framework-section reveal">
+            <div class="framework-header">
+                <h3>Research Framework</h3>
+                <p>Core engines driving our geospatial intelligence pipeline</p>
+            </div>
+            <div class="framework-grid">
+                <div class="engine-card">
+                    <h4>Label Assist</h4>
+                    <p>Geospatial active learning</p>
+                </div>
+                <div class="engine-card">
+                    <h4>Reasoning Engine</h4>
+                    <p>Causality & reasoning</p>
+                </div>
+                <div class="engine-card">
+                    <h4>Climate Engine</h4>
+                    <p>Physics-inspired networks</p>
+                </div>
+                <div class="engine-card">
+                    <h4>Mobility Engine</h4>
+                    <p>Graph neural networks</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="team-highlights reveal" style="text-align: center;">
+            <h3>The GeoVisionaries</h3>
+            <p style="color: var(--text-muted); margin-bottom: 2rem;">A collaborative group spanning Plaksha, UW Seattle, IIT Delhi, and Jana Urban Spaces.</p>
+            <a href="#" class="btn btn-secondary">Meet the Team</a>
+        </div>
+    </section>
+
+    <!-- Selected Publications -->
+    <section id="publications" class="publications">
+        <div class="section-header reveal">
+            <div>
+                <h2>Selected Publications</h2>
+                <p style="color: var(--text-muted);">A curated selection of recent contributions to the field of AI and Geospatial Science.</p>
+            </div>
+            <a href="#" class="btn btn-secondary">View All</a>
+        </div>
+        
+        <div class="pub-list">
+            <div class="pub-card reveal">
+                <div class="pub-year">2024</div>
+                <h3 class="pub-title">What's Up On The Roof: Tracking Cool Roofs in India with Satellite Imaging</h3>
+                <div class="pub-authors">Varchita Lalwani, <u>Anupam Sobti</u>, and Vishal Garg</div>
+                <div class="pub-venue">ACM Journal on Computing and Sustainable Societies</div>
+                <div class="pub-links">
+                    <a href="#" class="tag" style="background: var(--primary); color: white; border: none;"><i class="fas fa-file-pdf"></i> PDF</a>
+                </div>
+            </div>
+            
+            <div class="pub-card reveal">
+                <div class="pub-year">2024</div>
+                <h3 class="pub-title">Evaluation of computer vision pipeline for farm-level analytics: A case study in Sugarcane</h3>
+                <div class="pub-authors">Sambal Shikhar, Rajiv Ranjan, Aman Sa, and 5 more authors</div>
+                <div class="pub-venue">ACM SIGCAS/SIGCHI Conference on Computing and Sustainable Societies (COMPASS)</div>
+                <div class="pub-links">
+                    <a href="#" class="tag"><i class="fas fa-link"></i> HTML</a>
+                    <a href="#" class="tag"><i class="fas fa-file-pdf"></i> PDF</a>
+                </div>
+            </div>
+
+            <div class="pub-card reveal">
+                <div class="pub-year">2024</div>
+                <h3 class="pub-title">Label-free Anomaly Detection in Aerial Agricultural Images with Masked Image Modeling</h3>
+                <div class="pub-authors">Sambal Shikhar, and <u>Anupam Sobti</u></div>
+                <div class="pub-venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshop on Agriculture Vision</div>
+                <div class="pub-links">
+                    <a href="#" class="tag"><i class="fas fa-link"></i> HTML</a>
+                    <a href="#" class="tag"><i class="fas fa-file-pdf"></i> PDF</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container reveal">
+            <div class="contact-info">
+                <h2>Let's Collaborate</h2>
+                <p>Always open to discussing research collaborations, PhD opportunities, and industry partnerships.</p>
+            </div>
+            <div class="social-links">
+                <a href="#" class="social-icon" title="Email"><i class="fas fa-envelope"></i></a>
+                <a href="#" class="social-icon" title="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
+                <a href="#" class="social-icon" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-icon" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="social-icon" title="Mendeley"><i class="fab fa-mendeley"></i></a>
+                <a href="#" class="social-icon" title="RSS"><i class="fas fa-rss"></i></a>
+            </div>
+            <p style="margin-top: 15px; font-size: 0.85rem; opacity: 0.8; font-family: var(--font-body);">I prefer email for contacting me.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#research">Research</a>
+            <a href="#publications">Publications</a>
+            <a href="cv.pdf" target="_blank">CV</a>
+        </div>
+        <p class="copyright">&copy; 2026 Anupam Sobti. Built with passion for Science & Design.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
